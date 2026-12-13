@@ -1,0 +1,4 @@
+(function(){var bar=document.querySelector('.pfilter');if(!bar)return;var btns=bar.querySelectorAll('button'),cards=document.querySelectorAll('.pgrid .pcard'),st=document.getElementById('pstatus');
+function apply(f){var n=0;cards.forEach(function(c){var fs=(c.getAttribute('data-fields')||'').split('|');var show=(f==='*')||fs.indexOf(f)>-1;c.hidden=!show;if(show)n++;});
+btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-f')===f?'true':'false');});if(st){st.textContent='Показано '+n+' проекты';}}
+btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-f'));});});})();
