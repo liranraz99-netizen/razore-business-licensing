@@ -1,16 +1,32 @@
-# רישוי עסקים סביבתי: אישור המשרד להגנת הסביבה
+# רישוי עסקים והיתרים: מכלול היועצים לתיק ההיתר
 
-> ליווי סביבתי ברישוי עסקים: מסמך מידע סביבתי, מפרט אחיד ותנאי המשרד להגנת הסביבה, שפכים, חומרים מסוכנים, ריח והיתר אחוד. חייגו 03-6022210.
+> רישוי עסקים והיתרי בנייה: מכלול היועצים לתיק ההיתר ולרישוי העסק, נספחים סביבתיים, אקוסטיקה, קרינה, נגר, בנייה ירוקה וליווי מול הרשויות.
 
 האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
 טלפון: 03-6022210 · דוא״ל: info@razore.co.il
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-business-licensing/): ליווי סביבתי ברישוי עסקים: מסמך מידע סביבתי, מפרט אחיד ותנאי המשרד להגנת הסביבה, שפכים, חומרים מסוכנים, ריח והיתר אחוד. חייגו 03-6022210.
+- [דף הבית](https://liranraz99-netizen.github.io/razore-business-licensing/): רישוי עסקים והיתרי בנייה: מכלול היועצים לתיק ההיתר ולרישוי העסק, נספחים סביבתיים, אקוסטיקה, קרינה, נגר, בנייה ירוקה וליווי מול הרשויות.
 
 ## עמודים עיקריים
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-business-licensing/index.html): ליווי סביבתי ברישוי עסקים: מסמך מידע סביבתי, מפרט אחיד ותנאי המשרד להגנת הסביבה, שפכים, חומרים מסוכנים, ריח והיתר אחוד. חייגו 03-6022210.
-- [כל השירותים](https://liranraz99-netizen.github.io/razore-business-licensing/services.html): השירותים של רזאור בתחום ליווי סביבתי ברישוי עסקים: ליווי האישור הסביבתי לרישיון עסק, מסמך מידע סביבתי, בדיקת עמידה במפרט האחיד, שפכים, ניקוז ומשטחי תפעול ועוד.
+- [דף הבית](https://liranraz99-netizen.github.io/razore-business-licensing/index.html): רישוי עסקים והיתרי בנייה: מכלול היועצים לתיק ההיתר ולרישוי העסק, נספחים סביבתיים, אקוסטיקה, קרינה, נגר, בנייה ירוקה וליווי מול הרשויות.
+- [כל היועצים במכלול](https://liranraz99-netizen.github.io/razore-business-licensing/consultants.html): רזאור מספקת במסגרת מכלול היועצים לתיק ההיתר וברישוי העסק: תנועה, נוף, אינסטלציה, בטיחות אש, נגישות, מיגון, אקוסטיקה, בנייה ירוקה, תרמי, חשמל, קרקע, קרינה והידרולוגיה.
+- [יועץ תנועה](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-traffic.html): נספח תנועה וחניה לבקשה להיתר ולרישוי עסק: מאזן חניה לפי תקנות החניה, כניסות ויציאות, חניות נגישות ותיאום מול הרשות.
+- [פיתוח נוף](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-landscape.html): תכנית פיתוח ונוף לבקשה להיתר: מפלסים, גינון, שטחים פתוחים, עצים לשימור, גג מועיל וחלחול, בתיאום עם נספח הניקוז.
+- [אינסטלציה](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-plumbing.html): תכנון אינסטלציה לבקשה להיתר ולרישוי עסק: אספקת מים, ביוב, ניקוז מי גשם ומתקני תברואה לפי הל״ת ותקנות התברואה.
+- [בטיחות אש](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-fire.html): בטיחות אש בהיתר בנייה וברישוי עסק: נספח בטיחות, דרכי מילוט, מערכות כיבוי וגילוי, ותיאום מול כבאות והצלה.
+- [נגישות](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-accessibility.html): ייעוץ נגישות לבקשה להיתר ולרישוי עסק: נגישות מבנה ושירות, חוות דעת לבקשה להיתר ולתעודת גמר, והתאמות בעסק קיים.
+- [מיגון](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-shelter.html): ייעוץ מיגון לבקשה להיתר: ממ״ד, ממ״ק ומרחב מוגן, נספח מיגון, אישור פיקוד העורף ופטור ממיגון, כולל מסלול הממ״ד בפטור מהיתר.
+- [אקוסטיקה](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-acoustics.html): ייעוץ אקוסטי להיתר בנייה ולרישוי עסק: דוח אקוסטי לבקרת תכן ולאחר ביצוע, רעש מערכות ומזגנים, אולמות אירועים ורעש בלתי סביר.
+- [בנייה ירוקה](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-green-building.html): ייעוץ בנייה ירוקה לפי ת״י 5281 ותקנות הבנייה בת־הקיימה: שלב מקדמי להגשה, ליווי בבקרת תכן, ביצוע ותעודת גמר.
+- [יועץ תרמי](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-thermal.html): נספח בידוד תרמי לבקשה להיתר לפי ת״י 1045 והנחיות מינהל התכנון: חתכי מעטפת, מקדמי מעבר חום, גשרים תרמיים ובדיקת עיבוי.
+- [חשמל](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-electrical.html): תכנון חשמל לבקשה להיתר ולרישוי עסק: תיאום הנדסי לחדר שנאים, מערכות סולאריות, גנרטור, טעינת רכב חשמלי ובטיחות חשמל.
+- [קרקע וביסוס](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-soil.html): ייעוץ קרקע וביסוס לפרויקט בנייה: בדיקות קרקע, דוח קרקע והמלצות ביסוס לקונסטרוקטור, בתיאום עם החפירה, הניקוז וגזי הקרקע.
+- [קרינה](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-radiation.html): נספח קרינה בלתי מייננת להיתר ולרישוי עסק: חדרי שנאים, לוחות, קווי מתח ומקורות שידור, היתרי הקמה והפעלה ומדידות.
+- [הידרולוג](https://liranraz99-netizen.github.io/razore-business-licensing/consultant-hydrology.html): נספח הידרולוגי וניהול מי נגר להיתר בנייה: חלחול, השהיה, מפלסי הצפה וחניונים תת־קרקעיים, לפי מדיניות הנגר ותמ״א 1.
+- [נספחי היתר](https://liranraz99-netizen.github.io/razore-business-licensing/permit-annexes.html): מפת הנספחים לתיק ההיתר ולרישוי העסק: סביבה, אקוסטיקה, קרינה, נגר, בנייה ירוקה, תרמי, פסולת, אסבסט, עצים ועוד.
+- [רישוי לפי סוג עסק](https://liranraz99-netizen.github.io/razore-business-licensing/business-types.html): רישוי עסק לפי סוג עסק: מסעדות, מוסכים, מכבסות, בריכות, אולמות, מחסנים ותחנות תדלוק. פריטים בצו, מפרט אחיד ויועצים.
+- [כל השירותים](https://liranraz99-netizen.github.io/razore-business-licensing/services.html): השירותים של רזאור בתחום רישוי עסקים והיתרי בנייה: ליווי האישור הסביבתי לרישיון עסק, מסמך מידע סביבתי, בדיקת עמידה במפרט האחיד, שפכים, ניקוז ומשטחי תפעול ועוד.
 - [ליווי האישור הסביבתי לרישיון עסק](https://liranraz99-netizen.github.io/razore-business-licensing/svc-environmental-approval.html): ליווי קבלת האישור הסביבתי לרישיון עסק, היתר זמני או היתר מזורז: צו רישוי עסקים, מפרט אחיד ותנאי המשרד להגנת הסביבה.
 - [מסמך מידע סביבתי](https://liranraz99-netizen.github.io/razore-business-licensing/svc-environmental-data-document.html): הכנת מסמך מידע סביבתי לבקשה לרישיון עסק או היתר זמני, לפי המבנה שמפרסם המשרד להגנת הסביבה: תהליכים, חומרים, שפכים ופליטות.
 - [בדיקת עמידה במפרט האחיד](https://liranraz99-netizen.github.io/razore-business-licensing/svc-uniform-spec-gap.html): בדיקת עמידה במפרט האחיד לפריט בצו רישוי עסקים: מיפוי דרישות סביבתיות, סיור, דוח פערים ותוכנית תיקון לפני ביקורת.
@@ -18,21 +34,6 @@
 - [חומרים מסוכנים ופסולת מסוכנת](https://liranraz99-netizen.github.io/razore-business-licensing/svc-hazardous-materials.html): חומרים מסוכנים ברישוי עסקים: אחסון לפי תנאי המשרד, היתר רעלים, ותקנות סילוק פסולת חומרים מסוכנים התשנ״א-1990.
 - [פליטות לאוויר וריח](https://liranraz99-netizen.github.io/razore-business-licensing/svc-air-odor.html): פליטות לאוויר וריח ברישוי עסקים: מיפוי מקורות, נוהל המשרד להגדרת מפגעי ריח (2022) ודרישות המפרט האחיד.
 - [רעש מעסקים](https://liranraz99-netizen.github.io/razore-business-licensing/svc-business-noise.html): רעש ברישוי עסקים: מקורות רעש, מזגנים ומנועי קירור ואולמות. ליווי אקוסטי בשיתוף אתר האקוסטיקה של קבוצת רזאור.
-- [היערכות להיתר הסביבתי האחוד](https://liranraz99-netizen.github.io/razore-business-licensing/svc-integrated-permit.html): היערכות להיתר הסביבתי האחוד לפי חוק ייעול הליכי רישוי סביבתי התשפ״ד-2024: היתר פליטה, היתר רעלים ותנאי רישיון עסק בהיתר אחד.
-- [תהליך העבודה](https://liranraz99-netizen.github.io/razore-business-licensing/process.html): איך עובד תהליך ליווי סביבתי ברישוי עסקים מול הרשויות, מהפנייה ועד האישור.
-- [מפת הרגולציה](https://liranraz99-netizen.github.io/razore-business-licensing/regulation.html): האישור הסביבתי לרישיון עסק נשען על חוק רישוי עסקים, על הצו שמגדיר את העסקים טעוני הרישוי, על המפרט האחיד ועל התנאים של המשרד להגנת הסביבה.
-- [החוק והצו](https://liranraz99-netizen.github.io/razore-business-licensing/reg-licensing-law-order.html): איך החוק והצו קובעים אילו עסקים צריכים רישיון, ומתי נדרש אישור סביבתי.
-- [המפרט האחיד](https://liranraz99-netizen.github.io/razore-business-licensing/reg-uniform-spec.html): המפרט האחיד מרכז את הדרישות לכל פריט. כך מוצאים בו את הדרישות הסביבתיות.
-- [תנאי המשרד](https://liranraz99-netizen.github.io/razore-business-licensing/reg-moep-preconditions.html): מה כוללים התנאים המוקדמים למתן האישור לרישיון עסק לפי סעיף 7(א) לחוק.
-- [הרישוי המשולב](https://liranraz99-netizen.github.io/razore-business-licensing/reg-integrated-licensing.html): מה משתנה עם ההיתר הסביבתי האחוד, ומה לוח הזמנים לפי המשרד להגנת הסביבה.
-- [ערים](https://liranraz99-netizen.github.io/razore-business-licensing/cities.html): רישוי עסקים מתנהל מול רשות הרישוי המקומית, והאישור הסביבתי ניתן בידי היחידה הסביבתית המוסמכת או מחוז המשרד. בחרו עיר.
-- [מאמרים](https://liranraz99-netizen.github.io/razore-business-licensing/articles.html): מאמרים מקצועיים בנושא ליווי סביבתי ברישוי עסקים, על בסיס מקורות רשמיים.
-- [שאלות ותשובות](https://liranraz99-netizen.github.io/razore-business-licensing/faq.html): 15 שאלות ותשובות על ליווי סביבתי ברישוי עסקים.
-- [דוחות לדוגמה](https://liranraz99-netizen.github.io/razore-business-licensing/samples.html): דוחות לדוגמה בתחום ליווי סביבתי ברישוי עסקים: מבנה הדוח, הפרקים והטבלאות, בלי פרטי לקוח.
-- [מילון מונחים](https://liranraz99-netizen.github.io/razore-business-licensing/glossary.html): מילון מונחים בתחום ליווי סביבתי ברישוי עסקים.
-- [מקורות רשמיים](https://liranraz99-netizen.github.io/razore-business-licensing/sources.html): רשימת המקורות הרשמיים לאתר רישוי עסקים סביבתי: חוקים, תקנות, נהלים והנחיות.
-- [אודות](https://liranraz99-netizen.github.io/razore-business-licensing/about.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
-- [לקבלת הצעת מחיר](https://liranraz99-netizen.github.io/razore-business-licensing/contact.html): פנייה לרזאור הנדסה וייעוץ: רישוי עסקים סביבתי. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
 
 ## מידע נוסף
 
