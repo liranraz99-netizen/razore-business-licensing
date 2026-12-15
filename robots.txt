@@ -12,5 +12,5 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-business-licensing/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-business-licensing/image-sitemap.xml
+Sitemap: https://rishui-esek.com/sitemap.xml
+Sitemap: https://rishui-esek.com/image-sitemap.xml
